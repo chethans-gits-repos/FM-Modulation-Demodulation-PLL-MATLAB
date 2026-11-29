@@ -1,0 +1,9 @@
+====================================
+       FM DEMODULATION RESULTS
+====================================
+Message Frequency : 500.00 Hz
+Mean Square Error : 0.005484
+Root Mean Sq Error: 0.074051
+Mean Absolute Error: 0.056023
+Correlation       : 0.997437
+====================================
